@@ -1,0 +1,60 @@
+{
+    "processes": [
+        {
+            "id": "Process_1",
+            "name": "",
+            "nodes": [
+                {
+                    "type": "startEvent",
+                    "attributes": {
+                        "id": "StartEvent_1y45yut",
+                        "name": "\u5f00\u59cb"
+                    }
+                },
+                {
+                    "type": "serviceTask",
+                    "attributes": {
+                        "id": "Task_1hcentk",
+                        "name": "\u4efb\u52a11"
+                    }
+                },
+                {
+                    "type": "sequenceFlow",
+                    "attributes": {
+                        "id": "SequenceFlow_0h21x7r",
+                        "sourceRef": "StartEvent_1y45yut",
+                        "targetRef": "Task_1hcentk"
+                    }
+                },
+                {
+                    "type": "endEvent",
+                    "attributes": {
+                        "id": "Event_1tmla6l"
+                    }
+                },
+                {
+                    "type": "sequenceFlow",
+                    "attributes": {
+                        "id": "Flow_1g7g4s9",
+                        "sourceRef": "Task_1hcentk",
+                        "targetRef": "Event_1tmla6l"
+                    }
+                },
+                {
+                    "type": "textAnnotation",
+                    "attributes": {
+                        "id": "TextAnnotation_0emqvso"
+                    }
+                },
+                {
+                    "type": "association",
+                    "attributes": {
+                        "id": "Association_1iai720",
+                        "sourceRef": "Task_1hcentk",
+                        "targetRef": "TextAnnotation_0emqvso"
+                    }
+                }
+            ]
+        }
+    ]
+}
